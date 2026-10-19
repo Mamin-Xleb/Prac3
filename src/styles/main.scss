@@ -1,6 +1,6 @@
-@use "variables";
-@use "mixins";
-@use "base";
+@use "components/variables";
+@use "components/mixins";
+@use "components/base";
 
 body {
   font-family: sans-serif;
