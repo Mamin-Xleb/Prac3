@@ -1,7 +1,25 @@
-@use "components/variables";
-@use "components/mixins";
-@use "components/base";
+@use 'variables' as *;
+@use 'mixins' as *;
+@use 'base' as *;
+
+@use 'components/article' as *;
+@use 'components/footer-title' as *;
+@use 'components/header' as *;
+@use 'components/icon-button' as *;
+@use 'components/page-title' as *;
+@use 'components/slidebar' as *;
+@use 'components/tabs' as *;
+
+* {
+  box-sizing: border-box;
+}
 
 body {
-  font-family: sans-serif;
+  background: $color-bg; 
+}
+
+.container {
+  max-width: 1120px;     
+  padding: 0 15px;
+  margin: 0 auto;
 }
