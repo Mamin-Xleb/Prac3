@@ -1,0 +1,86 @@
+@use './../variables' as *;
+@use '/src/style/mixins' as *;
+
+.header {
+  width: 100%;
+  background-color: $bg-white;
+  height: 88px;
+  display: flex;
+  align-items: center;
+
+  &__logo {
+    width: 97px;
+    height: 51px;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__contacts {
+    display: none;
+  }
+
+  &__service {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    &::before {
+      content: '';
+      width: 2px;
+      height: 32px;
+      background-color: $muted;
+    }
+  }
+
+  @include tablet {
+    &__contacts {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    &__actions {
+      gap: 16px;
+    }
+
+    &__brand {
+      gap: 42px;
+    }
+
+    &__logo {
+      position: relative;
+    }
+
+    &__logo::before {
+      position: absolute;
+      content: '';
+      width: 2px;
+      height: 32px;
+      background-color: $muted;
+      left: -22px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+
+  @include desktop {
+    display: none;
+  }
+}
